@@ -1,6 +1,7 @@
 # Paquets que importo automaticament
 #include:graphicx
 #include:amsfonts
+#include:amssymb
 #include:amsmath
 #include:cancel
 #include:babel
@@ -23,3 +24,4 @@
 \reciproc
 \titulo
 \sepTri{text}{color}
+\sepDemo{text}
